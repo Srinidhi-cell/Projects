@@ -1,0 +1,172 @@
+/* ---------- General Page ---------- */
+
+body {
+    margin: 0;
+    padding: 40px;
+    background-color: #f6f0e5;
+    color: #30251f;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+
+/* ---------- Heading ---------- */
+
+h1 {
+    text-align: center;
+    color: #5b2630;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+}
+
+
+/* ---------- Search and Filters ---------- */
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input,
+select {
+    padding: 11px 14px;
+    border: 1px solid #b89b6d;
+    border-radius: 4px;
+    background-color: #fffaf0;
+    color: #30251f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+}
+
+input {
+    width: 240px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #7b3f4a;
+    box-shadow: 0 0 5px rgba(123, 63, 74, 0.2);
+}
+
+
+/* ---------- Book Table ---------- */
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #fffaf0;
+    box-shadow: 0 5px 20px rgba(70, 45, 30, 0.12);
+}
+
+th {
+    background-color: #5b2630;
+    color: #f8edda;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #ddcfbb;
+}
+
+tr:hover {
+    background-color: #f3e7d4;
+}
+
+
+/* ---------- Add to Cart Button ---------- */
+
+button {
+    padding: 8px 14px;
+    background-color: #8a5a32;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-family: Georgia, "Times New Roman", serif;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5b2630;
+}
+/* ---------- Registration ---------- */
+
+.registration {
+    width: 70%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fffaf0;
+    border: 1px solid #d2bd9d;
+    box-shadow: 0 5px 20px rgba(70, 45, 30, 0.1);
+}
+
+.registration h2 {
+    text-align: center;
+    color: #5b2630;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+#registrationForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+#registrationForm input {
+    width: auto;
+}
+
+#registrationForm label {
+    align-self: center;
+    color: #5b2630;
+}
+
+#registrationForm button {
+    grid-column: 1 / 3;
+    width: 150px;
+    margin: 10px auto 0;
+}
+
+#registrationMessage {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+.billing {
+    width: 60%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #fffaf0;
+    border: 1px solid #d2bd9d;
+    box-shadow: 0 5px 20px rgba(70, 45, 30, 0.1);
+}
+
+.billing h2 {
+    text-align: center;
+    color: #5b2630;
+    font-weight: normal;
+}
+
+.billing p {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 20px;
+    border-bottom: 1px solid #ddcfbb;
+}
+
+.billing h3 {
+    text-align: right;
+    color: #5b2630;
+    margin-top: 20px;
+}
